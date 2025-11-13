@@ -1,0 +1,72 @@
+:root {
+  --bg: #fff;
+  --bg-panel: #fff;
+  --color-heading: #161c22;
+  --color-text-opacity: rgba(22, 28, 45, 0.7);
+  --color-text: #161c2a;
+  --color-text-base: #161c2d;
+  --border: #383f53;
+  --color-body: #fff;
+  --review-bg: #f8f9fa; /* Light theme review background */
+  --review-text: #161c2d; /* Light text color */
+}
+
+[data-theme="light"].hero-bg {
+  background-image: url("../assets/images/hero-pattern.webp");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+[data-theme="dark"] {
+  --bg: #171a23;
+  --bg-panel: #f1f1f1;
+  --color-heading: #fff;
+  --color-text-opacity: rgba(255, 255, 255, 0.7);
+  --color-text: #fff;
+  --color-text-base: #161c2d;
+  --border: #ced4da;
+  --color-body: #000;
+  --review-bg: rgba(255, 255, 255, 0.25);
+  --review-text: rgba(255, 255, 255, 0.85);
+}
+
+/* === Fix About Me Theme Sync === */
+#about.full-site-modal,
+#about.full-site-modal .modal-body,
+#about.full-site-modal .modal-header {
+  background: var(--bg) !important;
+  color: var(--color-text) !important;
+}
+
+/* Overlay background adapts slightly for theme */
+/* Solid modal backgrounds */
+[data-theme="dark"] .full-site-modal,
+[data-theme="dark"] .modal {
+  background: #000;
+}
+
+[data-theme="light"] .full-site-modal,
+[data-theme="light"] .modal {
+  background: #fff;
+}
+
+.full-site-modal {
+  z-index: 9999; /* stays above all content */
+}
+
+/* Header adapts properly to theme */
+[data-theme="light"] .site-header {
+  background-color: #fff;
+  color: #000;
+}
+
+[data-theme="dark"] .site-header {
+  background-color: #1a1a1a;
+  color: #fff;
+}
+
+.site-header a,
+.site-header .nav-items {
+  color: inherit;
+}
